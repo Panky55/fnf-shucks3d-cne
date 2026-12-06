@@ -1,0 +1,4 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="rosedead" x="0" y="0" camx="90" camy="240" scale="0.73" flipX="false" isPlayer="false" icon="rose" color="#fae249" holdTime="6" antialiasing="true" gameOverChar="bf-dead">
+  <anim name="idle" anim="idle" fps="24" loop="false" x="0" y="0" />
+</character>

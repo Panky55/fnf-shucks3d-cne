@@ -1,0 +1,4 @@
+<!DOCTYPE codename-engine-character>
+<character sprite="dbtgimpatient" x="0" y="0" camx="-350" camy="0" scale="1.3" flipX="false" isPlayer="false" icon="dbtg" color="#e86922" holdTime="6" antialiasing="true" gameOverChar="bf-dead">
+  <anim name="idle" anim="idle" fps="24" loop="true" x="0" y="0" />
+</character>

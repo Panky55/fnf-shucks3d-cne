@@ -1,0 +1,7 @@
+<!DOCTYPE codename-engine-splashes>
+<splashes sprite="noteSplashes/noteSplashes" alpha="0.6">
+  <strum id="0"><anim name="left1" anim="note splash purple 1" fps="24" x="-25" y="-20"/><anim name="left2" anim="note splash purple 2" fps="24" x="-25" y="-20"/></strum>
+  <strum id="1"><anim name="down1" anim="note splash blue 1" fps="24" x="-25" y="-20"/><anim name="down2" anim="note splash blue 2" fps="24" x="-25" y="-20"/></strum>
+  <strum id="2"><anim name="up1" anim="note splash green 1" fps="24" x="-25" y="-20"/><anim name="up2" anim="note splash green 2" fps="24" x="-25" y="-20"/></strum>
+  <strum id="3"><anim name="right1" anim="note splash red 1" fps="24" x="-25" y="-20"/><anim name="right2" anim="note splash red 2" fps="24" x="-25" y="-20"/></strum>
+</splashes>

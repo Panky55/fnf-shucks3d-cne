@@ -1,0 +1,7402 @@
+{
+  "events": [
+    {
+      "name": "Shucks Event",
+      "time": 0,
+      "params": [
+        "Videoplayer",
+        "intro",
+        "true"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 9384.61538461538,
+      "params": [
+        "Edit Shadow",
+        "dad",
+        "false"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 9384.61538461538,
+      "params": [
+        "fadein",
+        "white",
+        "0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 9384.61538461538,
+      "params": [
+        "fadeout",
+        "black",
+        "0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 9384.61538461538,
+      "params": [
+        "Hud Fade",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 9384.61538461538,
+      "params": [
+        "fadein",
+        "whiteother",
+        "0.1"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 9846.15384615385,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 9846.15384615385,
+      "params": [
+        "Screen Shake",
+        "0.1,0.02",
+        "0.1,0.01"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 9846.15384615385,
+      "params": [
+        "fadeout",
+        "white",
+        "15"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 9846.15384615385,
+      "params": [
+        "OpponentNotesFade",
+        "5",
+        "0.2"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 9846.15384615385,
+      "params": [
+        "Cinematics (With HUD)",
+        "7",
+        "75"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 9846.15384615385,
+      "params": [
+        "fadeout",
+        "whiteother",
+        "5"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 19692.3076923077,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 19692.3076923077,
+      "params": [
+        "Screen Shake",
+        "0.1,0.02",
+        "0.1,0.01"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 20307.6923076923,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 20923.0769230769,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 21538.4615384615,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 22153.8461538462,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 22769.2307692308,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 23384.6153846154,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 24000,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 24615.3846153846,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 25230.7692307692,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 25846.1538461538,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 26461.5384615385,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 27076.9230769231,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 27692.3076923077,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 28307.6923076923,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 28923.0769230769,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 28923.0769230769,
+      "params": [
+        "zoom",
+        "1.2",
+        "0.8"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 28923.0769230769,
+      "params": [
+        "fadein",
+        "black",
+        "0.2"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 28923.0769230769,
+      "params": [
+        "Hud Fade",
+        "0",
+        "7"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 29538.4615384615,
+      "params": [
+        "Videoplayer",
+        "start",
+        "true"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 34461.5384615385,
+      "params": [
+        "Change Character",
+        "dad",
+        "dbtgdoor"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 38923.0769230769,
+      "params": [
+        "fadein",
+        "white",
+        "0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 38923.0769230769,
+      "params": [
+        "fadeout",
+        "black",
+        "0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 38923.0769230769,
+      "params": [
+        "fadein",
+        "whiteother",
+        "0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 38923.0769230769,
+      "params": [
+        "Hud Fade",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 39384.6153846154,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 39384.6153846154,
+      "params": [
+        "fadeout",
+        "white",
+        "0.5"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 39384.6153846154,
+      "params": [
+        "fadeout",
+        "whiteother",
+        "0.5"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 40000,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 40615.3846153846,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 41076.9230769231,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 41538.4615384616,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 41846.1538461539,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 42461.5384615385,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 43076.9230769231,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 43538.4615384616,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 44000,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 44307.6923076923,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 44923.0769230769,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 45538.4615384616,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 46000,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 46461.5384615385,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 46769.2307692308,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 47384.6153846154,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 48000,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 48230.7692307693,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 48461.5384615385,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 48461.5384615385,
+      "params": [
+        "zoom",
+        "1.5",
+        "2"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 48461.5384615385,
+      "params": [
+        "fadein",
+        "black",
+        "4"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 48461.5384615385,
+      "params": [
+        "Hud Fade",
+        "0.3",
+        "8"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 48461.5384615385,
+      "params": [
+        "Cinematics (With HUD)",
+        "1",
+        "0"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 49153.8461538462,
+      "params": [
+        "Hud Fade",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 49153.8461538462,
+      "params": [
+        "fadein",
+        "white",
+        "0.1"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 49153.8461538462,
+      "params": [
+        "fadein",
+        "whiteother",
+        "0.1"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 49230.7692307693,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 49230.7692307693,
+      "params": [
+        "fadeout",
+        "black",
+        "0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 49230.7692307693,
+      "params": [
+        "fadeout",
+        "black",
+        "5"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 49230.7692307693,
+      "params": [
+        "fadeout",
+        "white",
+        "5"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 49230.7692307693,
+      "params": [
+        "fadeout",
+        "whiteother",
+        "1"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 49230.7692307693,
+      "params": [
+        "Change Character",
+        "dad",
+        "dbtg"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 49230.7692307693,
+      "params": [
+        "Change Character",
+        "bf",
+        "marvin"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 49230.7692307693,
+      "params": [
+        "fadein",
+        "logo",
+        "0.01"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 49230.7692307693,
+      "params": [
+        "zoom",
+        "0.6",
+        "0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 49230.7692307693,
+      "params": [
+        "zoom",
+        "0.6",
+        "1"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 49538.4615384616,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 49846.1538461539,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 50153.8461538462,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 50461.5384615385,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 50769.2307692308,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 51076.9230769231,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 51384.6153846154,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 51692.3076923077,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 52000,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 52307.6923076924,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 52615.3846153847,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 52923.076923077,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 52923.076923077,
+      "params": [
+        "fadeout",
+        "logo",
+        "5"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 53230.7692307693,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 53538.4615384616,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 53846.1538461539,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 54153.8461538462,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 54461.5384615385,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 54769.2307692308,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 55076.9230769231,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 55384.6153846154,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 55692.3076923077,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 56000.0000000001,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 56307.6923076924,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 56615.3846153847,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 56923.076923077,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 57230.7692307693,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 57538.4615384616,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 57846.1538461539,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 58153.8461538462,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 58461.5384615385,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 58769.2307692308,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 59076.9230769231,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 59384.6153846154,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 59692.3076923078,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 60000.0000000001,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 60307.6923076924,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 60615.3846153847,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 60923.076923077,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 61230.7692307693,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 61538.4615384616,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 61846.1538461539,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 62153.8461538462,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 62461.5384615385,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 62769.2307692308,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 63076.9230769232,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 63384.6153846155,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 63692.3076923078,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 64000.0000000001,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 64307.6923076924,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 64615.3846153847,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 64923.076923077,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 65230.7692307693,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 65538.4615384616,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 65846.1538461539,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 66153.8461538462,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 66461.5384615385,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 66769.2307692309,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 67076.9230769232,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 67384.6153846155,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 67692.3076923078,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 68000.0000000001,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 68153.8461538462,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 68461.5384615385,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 68769.2307692309,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 68923.076923077,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 69230.7692307693,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 69538.4615384616,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 69846.1538461539,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 70153.8461538462,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 70461.5384615385,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 70769.2307692308,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 71076.9230769232,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 71384.6153846155,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 71692.3076923078,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 72000.0000000001,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 72307.6923076924,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 72615.3846153847,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 72923.076923077,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 73230.7692307693,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 73538.4615384616,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 73846.1538461539,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 74153.8461538462,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 74461.5384615385,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 74769.2307692309,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 75076.9230769232,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 75384.6153846155,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 75692.3076923078,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 76000.0000000001,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 76307.6923076924,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 76615.3846153847,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 76923.076923077,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 77230.7692307693,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 77538.4615384616,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 77538.4615384616,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 77846.1538461539,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 78153.8461538462,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 78461.5384615385,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 78769.2307692308,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 78769.2307692308,
+      "params": [
+        "Edit Shadow",
+        "dad",
+        "true"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 79076.9230769231,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 79384.6153846154,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 79692.3076923078,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 80000.0000000001,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 80307.6923076924,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 80615.3846153847,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 80923.076923077,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 81230.7692307693,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 81538.4615384616,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 81846.1538461539,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 82153.8461538462,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 82461.5384615385,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 82769.2307692308,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 83076.9230769232,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 83384.6153846155,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 83692.3076923078,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 83692.3076923078,
+      "params": [
+        "Edit Shadow",
+        "dad",
+        "false"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 83692.3076923078,
+      "params": [
+        "Edit Shadow",
+        "boyfriend",
+        "true"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 84000.0000000001,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 84307.6923076924,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 84615.3846153847,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 84923.076923077,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 85230.7692307693,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 85538.4615384616,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 85846.1538461539,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 86153.8461538462,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 86461.5384615385,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 86769.2307692309,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 87076.9230769232,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 87384.6153846155,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 87384.6153846155,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 87692.3076923078,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 87692.3076923078,
+      "params": [
+        "zoom",
+        "1.5",
+        "2"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 88000.0000000001,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 88307.6923076924,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 88461.5384615386,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 88615.3846153847,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 88615.3846153847,
+      "params": [
+        "Edit Shadow",
+        "boyfriend",
+        "false"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 88615.3846153848,
+      "params": [
+        "fadein",
+        "white",
+        "0.01"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 88615.3846153848,
+      "params": [
+        "Change Character",
+        "dad",
+        "dbtgvs"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 88615.3846153848,
+      "params": [
+        "Change Character",
+        "bf",
+        "marvinvs"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 88615.3846153848,
+      "params": [
+        "Cinematics (With HUD)",
+        "1",
+        "80"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 88692.3076923078,
+      "params": [
+        "fadeout",
+        "white",
+        "1"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 103384.615384616,
+      "params": [
+        "fadein",
+        "white",
+        "0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 103384.615384616,
+      "params": [
+        "Change Character",
+        "dad",
+        "dbtgimpatient"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 103384.615384616,
+      "params": [
+        "Change Character",
+        "bf",
+        "marvin"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 103461.538461539,
+      "params": [
+        "fadeout",
+        "white",
+        "0.5"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 104615.384615385,
+      "params": [
+        "Play Animation",
+        "idle",
+        "dad"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 108307.692307693,
+      "params": [
+        "Hud Fade",
+        "0",
+        "2"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 108307.692307693,
+      "params": [
+        "fadein",
+        "black",
+        "0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 111615.384615385,
+      "params": [
+        "fadein",
+        "yourturn",
+        "3"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 112923.076923077,
+      "params": [
+        "fadein",
+        "blood",
+        "0.4"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 112923.076923077,
+      "params": [
+        "fadein",
+        "white",
+        "1"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 112923.076923077,
+      "params": [
+        "fadeout",
+        "black",
+        "1"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 112923.076923077,
+      "params": [
+        "Hud Fade",
+        "1",
+        "3"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 113230.769230769,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 113230.769230769,
+      "params": [
+        "fadein",
+        "white",
+        "0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 113230.769230769,
+      "params": [
+        "Change Character",
+        "dad",
+        "dbtg"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 113230.769230769,
+      "params": [
+        "Hud Fade",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 113230.769230769,
+      "params": [
+        "fadeout",
+        "yourturn",
+        "0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 113230.769230769,
+      "params": [
+        "fadeout",
+        "yourturn",
+        "3"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 113230.769230769,
+      "params": [
+        "fadeout",
+        "yourturn",
+        "0.01"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 113307.692307693,
+      "params": [
+        "fadeout",
+        "white",
+        "1"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 113538.461538462,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 113846.153846154,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 114153.846153846,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 114461.538461539,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 114769.230769231,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 115076.923076923,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 115384.615384616,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 115692.307692308,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 116000,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 116307.692307693,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 116615.384615385,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 116923.076923077,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 117230.769230769,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 117538.461538462,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 117846.153846154,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 118153.846153846,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 118461.538461539,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 118769.230769231,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 119076.923076923,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 119384.615384616,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 119692.307692308,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 120000,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 120307.692307693,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 120615.384615385,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 120923.076923077,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 121230.769230769,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 121538.461538462,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 121846.153846154,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 122153.846153846,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 122461.538461539,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 122769.230769231,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 123076.923076923,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 123384.615384616,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 123692.307692308,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 124000,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 124307.692307693,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 124615.384615385,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 124923.076923077,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 125230.769230769,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 125538.461538462,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 125846.153846154,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 126153.846153846,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 126461.538461539,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 126769.230769231,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 127076.923076923,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 127384.615384616,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 127692.307692308,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 128000,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 128307.692307693,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 128615.384615385,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 128923.076923077,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 129230.769230769,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 129538.461538462,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 129846.153846154,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 130153.846153846,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 130461.538461539,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 130769.230769231,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 131076.923076923,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 131384.615384616,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 131692.307692308,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 132000,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 132307.692307693,
+      "params": [
+        "zoom",
+        "2",
+        "0.6"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 132615.384615385,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 132923.076923077,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 132923.076923077,
+      "params": [
+        "zoom",
+        "0.6",
+        "0.05"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 132923.076923077,
+      "params": [
+        "fadein",
+        "white",
+        "0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 132923.076923077,
+      "params": [
+        "Cinematics (With HUD)",
+        "0.4",
+        "0"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 133076.923076923,
+      "params": [
+        "fadeout",
+        "white",
+        "0.5"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 133230.769230769,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 133538.461538462,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 133846.153846154,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 134153.846153846,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 134461.538461539,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 134769.230769231,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 135076.923076923,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 135384.615384616,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 135692.307692308,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 136000,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 136307.692307693,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 136615.384615385,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 136923.076923077,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 137230.769230769,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 137538.461538462,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 137846.153846154,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 138153.846153846,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 138461.538461539,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 138769.230769231,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 139076.923076923,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 139384.615384616,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 139692.307692308,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 140000,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 140307.692307692,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 140615.384615385,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 140923.076923077,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 141230.769230769,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 141538.461538462,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 141846.153846154,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 142153.846153846,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 142461.538461539,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 142769.230769231,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 143076.923076923,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 143384.615384616,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 143692.307692308,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 144000,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 144307.692307692,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 144615.384615385,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 144923.076923077,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 145230.769230769,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 145538.461538462,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 145846.153846154,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 146153.846153846,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 146461.538461539,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 146769.230769231,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 147076.923076923,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 147384.615384616,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 147692.307692308,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 148000,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 148307.692307692,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 148615.384615385,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 148923.076923077,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 149230.769230769,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 149538.461538462,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 149846.153846154,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 150153.846153846,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 150461.538461539,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 150769.230769231,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 151076.923076923,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 151384.615384615,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 151692.307692308,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 152000,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 152000,
+      "params": [
+        "fadeout",
+        "blood",
+        "2"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 152307.692307692,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 152615.384615385,
+      "params": [
+        "Change Character",
+        "dad",
+        "dbtgrose"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 152615.384615385,
+      "params": [
+        "zoom",
+        "1.5",
+        "0.2"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 155076.923076923,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 174769.230769231,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 174769.230769231,
+      "params": [
+        "fadein",
+        "white",
+        "0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 174769.230769231,
+      "params": [
+        "fadein",
+        "rose",
+        "10"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 174846.153846154,
+      "params": [
+        "fadeout",
+        "white",
+        "0.5"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 175384.615384615,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 176000,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 176615.384615384,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 177230.769230769,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 177846.153846154,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 178461.538461538,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 179076.923076923,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 179692.307692308,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 180307.692307692,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 180923.076923077,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 181538.461538461,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 182153.846153846,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 182769.230769231,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 183384.615384615,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 184000,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 184615.384615384,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 185230.769230769,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 185846.153846154,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 186461.538461538,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 187076.923076923,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 187692.307692307,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 188307.692307692,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 188923.076923077,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 189538.461538461,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 189846.153846154,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 190153.846153846,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 190461.538461538,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 190769.23076923,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 191076.923076923,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 191384.615384615,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 191692.307692307,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 192000,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 192153.846153846,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 192307.692307692,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 192461.538461538,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 192615.384615384,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 192769.23076923,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 192923.076923077,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 193076.923076923,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 193230.769230769,
+      "params": [
+        "zoom",
+        "2.2",
+        "2"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 193230.769230769,
+      "params": [
+        "fadeout",
+        "rose",
+        "2"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 193230.769230769,
+      "params": [
+        "fadein",
+        "black",
+        "1.1"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 193307.692307692,
+      "params": [
+        "Add Camera Zoom",
+        "0.03",
+        "0.02"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 193384.615384615,
+      "params": [
+        "Add Camera Zoom",
+        "0.03",
+        "0.02"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 193461.538461538,
+      "params": [
+        "Add Camera Zoom",
+        "0.03",
+        "0.02"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 193538.461538461,
+      "params": [
+        "Add Camera Zoom",
+        "0.03",
+        "0.02"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 193615.384615384,
+      "params": [
+        "Add Camera Zoom",
+        "0.03",
+        "0.02"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 193692.307692307,
+      "params": [
+        "Add Camera Zoom",
+        "0.03",
+        "0.02"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 193769.23076923,
+      "params": [
+        "Add Camera Zoom",
+        "0.03",
+        "0.02"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 193846.153846154,
+      "params": [
+        "Add Camera Zoom",
+        "0.03",
+        "0.02"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 193923.076923077,
+      "params": [
+        "Add Camera Zoom",
+        "0.03",
+        "0.02"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 194000,
+      "params": [
+        "Add Camera Zoom",
+        "0.03",
+        "0.02"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 194076.923076923,
+      "params": [
+        "Add Camera Zoom",
+        "0.03",
+        "0.02"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 194153.846153846,
+      "params": [
+        "Add Camera Zoom",
+        "0.03",
+        "0.02"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 194153.846153846,
+      "params": [
+        "Hud Fade",
+        "0",
+        "3"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 194230.769230769,
+      "params": [
+        "Add Camera Zoom",
+        "0.03",
+        "0.02"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 194307.692307692,
+      "params": [
+        "Add Camera Zoom",
+        "0.03",
+        "0.02"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 194384.615384615,
+      "params": [
+        "Add Camera Zoom",
+        "0.03",
+        "0.02"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 194461.538461538,
+      "params": [
+        "Videoplayer",
+        "shutyertrap",
+        "true"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 215384.615384615,
+      "params": [
+        "Change Character",
+        "dad",
+        "dbtgwhite"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 215384.615384615,
+      "params": [
+        "Change Character",
+        "bf",
+        "marvinwhite"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 215384.615384615,
+      "params": [
+        "Change Character",
+        "gf",
+        "rosedeadwhite"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 216615.384615384,
+      "params": [
+        "Hud Fade",
+        "1",
+        "2.5"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 216615.384615384,
+      "params": [
+        "fadeout",
+        "black",
+        "2.5"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 216615.384615384,
+      "params": [
+        "zoom",
+        "0.7",
+        "8.7"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 224307.692307692,
+      "params": [
+        "Add Camera Zoom",
+        "0.01",
+        "0.01"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 224615.384615384,
+      "params": [
+        "Add Camera Zoom",
+        "0.03",
+        "0.02"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 224923.076923076,
+      "params": [
+        "Add Camera Zoom",
+        "0.03",
+        "0.02"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 225076.923076922,
+      "params": [
+        "Add Camera Zoom",
+        "0.03",
+        "0.02"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 225230.769230769,
+      "params": [
+        "Add Camera Zoom",
+        "0.03",
+        "0.02"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 225230.769230769,
+      "params": [
+        "zoom",
+        "1.5",
+        "1"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 225384.615384615,
+      "params": [
+        "Add Camera Zoom",
+        "0.03",
+        "0.02"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 225538.461538461,
+      "params": [
+        "Add Camera Zoom",
+        "0.03",
+        "0.02"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 225692.307692307,
+      "params": [
+        "Add Camera Zoom",
+        "0.03",
+        "0.02"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 225846.153846153,
+      "params": [
+        "Add Camera Zoom",
+        "0.03",
+        "0.02"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 225999.999999999,
+      "params": [
+        "Add Camera Zoom",
+        "0.01",
+        "0.01"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 226153.846153846,
+      "params": [
+        "Add Camera Zoom",
+        "0.03",
+        "0.02"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 226230.769230769,
+      "params": [
+        "Add Camera Zoom",
+        "0.03",
+        "0.02"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 226307.692307692,
+      "params": [
+        "Add Camera Zoom",
+        "0.03",
+        "0.02"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 226384.615384615,
+      "params": [
+        "Add Camera Zoom",
+        "0.03",
+        "0.02"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 226384.615384615,
+      "params": [
+        "fadein",
+        "0.001",
+        "white"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 226384.615384615,
+      "params": [
+        "fadein",
+        "whiteother",
+        "0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 226461.538461538,
+      "params": [
+        "Screen Shake",
+        "0.1, 0.001",
+        "0.1, 0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 226461.538461538,
+      "params": [
+        "Change Character",
+        "dad",
+        "dbtgfov"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 226461.538461538,
+      "params": [
+        "fadeout",
+        "blood",
+        "2"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 226461.538461538,
+      "params": [
+        "fadeout",
+        "whiteother",
+        "3"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 226461.538461538,
+      "params": [
+        "fadeout",
+        "white",
+        "7"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 226474.358974358,
+      "params": [
+        "Screen Shake",
+        "0.2, 0.001",
+        "0.2, 0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 226487.179487179,
+      "params": [
+        "Screen Shake",
+        "0.3, 0.001",
+        "0.3, 0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 226499.999999999,
+      "params": [
+        "Screen Shake",
+        "0.4, 0.001",
+        "0.4, 0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 226512.82051282,
+      "params": [
+        "Screen Shake",
+        "0.5, 0.001",
+        "0.5, 0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 226525.64102564,
+      "params": [
+        "Screen Shake",
+        "0.6, 0.001",
+        "0.6, 0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 226538.461538461,
+      "params": [
+        "Screen Shake",
+        "0.7, 0.001",
+        "0.7, 0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 226551.282051281,
+      "params": [
+        "Screen Shake",
+        "0.8, 0.001",
+        "0.8, 0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 226564.102564102,
+      "params": [
+        "Screen Shake",
+        "0.9, 0.001",
+        "0.9, 0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 226576.923076922,
+      "params": [
+        "Screen Shake",
+        "1, 0.001",
+        "1, 0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 241230.769230768,
+      "params": [
+        "zoom",
+        "1.5",
+        "2"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 243692.307692307,
+      "params": [
+        "zoom",
+        "1.5",
+        "2"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 244384.615384615,
+      "params": [
+        "Hud Fade",
+        "0",
+        "5"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 244923.076923076,
+      "params": [
+        "Videoplayer",
+        "shucks",
+        "true"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 265769.23076923,
+      "params": [
+        "Change Character",
+        "gf",
+        "rosedead"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 265769.23076923,
+      "params": [
+        "fadein",
+        "white",
+        "0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 265769.23076923,
+      "params": [
+        "Hud Fade",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 265769.23076923,
+      "params": [
+        "fadein",
+        "shucks",
+        "0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 265769.23076923,
+      "params": [
+        "fadein",
+        "whiteother",
+        "0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 265769.23076923,
+      "params": [
+        "fadeout",
+        "black",
+        "0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 265846.153846153,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 265846.153846153,
+      "params": [
+        "Change Character",
+        "dad",
+        "dbtgblood"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 265846.153846153,
+      "params": [
+        "Change Character",
+        "bf",
+        "marvinbrave"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 265846.153846153,
+      "params": [
+        "Change Character",
+        "gf",
+        "rosedead"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 265846.153846153,
+      "params": [
+        "fadeout",
+        "whiteother",
+        "1"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 265846.153846153,
+      "params": [
+        "fadeout",
+        "white",
+        "1"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 265846.153846153,
+      "params": [
+        "fadein",
+        "blood",
+        "0.5"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 265846.153846153,
+      "params": [
+        "fadein",
+        "speed",
+        "1"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 265846.153846153,
+      "params": [
+        "fadein",
+        "redui",
+        "10"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 265849.358974358,
+      "params": [
+        "Screen Shake",
+        "0.1, 0.002",
+        "0.1, 0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 265852.564102563,
+      "params": [
+        "Screen Shake",
+        "0.2, 0.002",
+        "0.2, 0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 265855.769230768,
+      "params": [
+        "Screen Shake",
+        "0.3, 0.002",
+        "0.3, 0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 265858.974358974,
+      "params": [
+        "Screen Shake",
+        "0.4, 0.002",
+        "0.4, 0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 265862.179487179,
+      "params": [
+        "Screen Shake",
+        "0.5, 0.002",
+        "0.5, 0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 265865.384615384,
+      "params": [
+        "Screen Shake",
+        "0.6, 0.002",
+        "0.6, 0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 265868.589743589,
+      "params": [
+        "Screen Shake",
+        "0.7, 0.002",
+        "0.7, 0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 265871.794871794,
+      "params": [
+        "Screen Shake",
+        "0.8, 0.002",
+        "0.8, 0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 265874.999999999,
+      "params": [
+        "Screen Shake",
+        "0.9, 0.002",
+        "0.9, 0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 265878.205128204,
+      "params": [
+        "Screen Shake",
+        "1, 0.002",
+        "1, 0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 265881.410256409,
+      "params": [
+        "Screen Shake",
+        "1.1, 0.002",
+        "1.1, 0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 265884.615384615,
+      "params": [
+        "Screen Shake",
+        "1.2, 0.002",
+        "1.2, 0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 265887.82051282,
+      "params": [
+        "Screen Shake",
+        "1.3, 0.002",
+        "1.3, 0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 265891.025641025,
+      "params": [
+        "Screen Shake",
+        "1.4, 0.002",
+        "1.4, 0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 265894.23076923,
+      "params": [
+        "Screen Shake",
+        "1.5, 0.002",
+        "1.5, 0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 265897.435897435,
+      "params": [
+        "Screen Shake",
+        "1.6, 0.002",
+        "1.6, 0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 265900.64102564,
+      "params": [
+        "Screen Shake",
+        "1.7, 0.002",
+        "1.7, 0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 265903.846153845,
+      "params": [
+        "Screen Shake",
+        "1.8, 0.002",
+        "1.8, 0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 265907.05128205,
+      "params": [
+        "Screen Shake",
+        "1.9, 0.002",
+        "1.9, 0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 265910.256410256,
+      "params": [
+        "Screen Shake",
+        "2.0, 0.002",
+        "2.0, 0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 265913.461538461,
+      "params": [
+        "Screen Shake",
+        "2.1, 0.002",
+        "2.1, 0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 265916.666666666,
+      "params": [
+        "Screen Shake",
+        "2.2, 0.002",
+        "2.2, 0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 265919.871794871,
+      "params": [
+        "Screen Shake",
+        "2.3, 0.002",
+        "2.3, 0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 265923.076923076,
+      "params": [
+        "Screen Shake",
+        "2.4, 0.002",
+        "2.4, 0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 265926.282051281,
+      "params": [
+        "Screen Shake",
+        "2.5, 0.002",
+        "2.5, 0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 265929.487179486,
+      "params": [
+        "Screen Shake",
+        "2.6, 0.002",
+        "2.6, 0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 266153.846153845,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 266461.538461538,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 266769.23076923,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 267076.923076922,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 267384.615384615,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 267692.307692307,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 267692.307692307,
+      "params": [
+        "fadeout",
+        "shucks",
+        "2"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 267999.999999999,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 268307.692307691,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 268615.384615384,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 268923.076923076,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 269230.769230768,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 269538.461538461,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 269538.461538461,
+      "params": [
+        "Change Character",
+        "bf",
+        "marvinrose"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 269538.461538461,
+      "params": [
+        "zoom",
+        "1.5",
+        "1"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 269846.153846153,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 269846.153846153,
+      "params": [
+        "Change Character",
+        "gf",
+        "roseangry"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 269846.153846153,
+      "params": [
+        "Play Animation",
+        "freddyfazbear",
+        "gf"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 270153.846153845,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 270461.538461538,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 270769.23076923,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 271076.923076922,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 271384.615384615,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 271692.307692307,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 271999.999999999,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 272307.692307692,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 272615.384615384,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 272923.076923076,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 273230.769230768,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 273538.461538461,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 273846.153846153,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 274153.846153845,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 274461.538461538,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 274769.23076923,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 275076.923076922,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 275384.615384615,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 275692.307692307,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 275692.307692307,
+      "params": [
+        "Change Character",
+        "bf",
+        "marvinbrave"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 275999.999999999,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 276307.692307692,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 276615.384615384,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 276923.076923076,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 277230.769230769,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 277538.461538461,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 277846.153846153,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 278153.846153845,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 278461.538461538,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 278769.23076923,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 279076.923076922,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 279384.615384615,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 279692.307692307,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 279999.999999999,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 280307.692307692,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 280615.384615384,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 280923.076923076,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 281230.769230769,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 281538.461538461,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 281846.153846153,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 282153.846153846,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 282461.538461538,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 282769.23076923,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 283076.923076922,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 283384.615384615,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 283692.307692307,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 283999.999999999,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 284307.692307692,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 284615.384615384,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 284923.076923076,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 285230.769230769,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 285538.461538461,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 285538.461538461,
+      "params": [
+        "Change Character",
+        "dad",
+        "dbtgwhite"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 285538.461538461,
+      "params": [
+        "Change Character",
+        "bf",
+        "marvinwhite"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 285538.461538461,
+      "params": [
+        "red or white",
+        "true",
+        ""
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 285538.461538461,
+      "params": [
+        "fadeout",
+        "fire2",
+        "0.01"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 285538.461538461,
+      "params": [
+        "fadeout",
+        "fire3",
+        "0.01"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 285538.461538461,
+      "params": [
+        "fadeout",
+        "redui",
+        "0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 285538.461538461,
+      "params": [
+        "Change Character",
+        "gf",
+        "rosewhite"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 286153.846153846,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 286157.051282051,
+      "params": [
+        "red or white",
+        "false",
+        ""
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 286769.23076923,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 286769.23076923,
+      "params": [
+        "red or white",
+        "true",
+        ""
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 287230.769230769,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 287233.974358974,
+      "params": [
+        "red or white",
+        "false",
+        ""
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 287692.307692307,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 287695.512820512,
+      "params": [
+        "red or white",
+        "true",
+        ""
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 287999.999999999,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 287999.999999999,
+      "params": [
+        "red or white",
+        "false",
+        ""
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 288615.384615384,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 288618.589743589,
+      "params": [
+        "red or white",
+        "true",
+        ""
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 289230.769230769,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 289233.974358974,
+      "params": [
+        "red or white",
+        "false",
+        ""
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 289692.307692307,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 289695.512820512,
+      "params": [
+        "red or white",
+        "true",
+        ""
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 290153.846153846,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 290157.051282051,
+      "params": [
+        "red or white",
+        "false",
+        ""
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 290461.538461538,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 290464.743589743,
+      "params": [
+        "red or white",
+        "true",
+        ""
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 291076.923076922,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 291080.128205128,
+      "params": [
+        "red or white",
+        "false",
+        ""
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 291692.307692307,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 291692.307692307,
+      "params": [
+        "red or white",
+        "true",
+        ""
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 292153.846153846,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 292157.051282051,
+      "params": [
+        "red or white",
+        "false",
+        ""
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 292615.384615384,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 292618.589743589,
+      "params": [
+        "red or white",
+        "true",
+        ""
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 292923.076923076,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 292923.076923076,
+      "params": [
+        "red or white",
+        "false",
+        ""
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 293538.461538461,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 293541.666666666,
+      "params": [
+        "red or white",
+        "true",
+        ""
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 294153.846153846,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 294157.051282051,
+      "params": [
+        "red or white",
+        "false",
+        ""
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 294461.538461538,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 294615.384615384,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 294618.589743589,
+      "params": [
+        "red or white",
+        "true",
+        ""
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 294769.23076923,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 294923.076923076,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 295076.923076922,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 295080.128205128,
+      "params": [
+        "red or white",
+        "false",
+        ""
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 295230.769230769,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 295384.615384615,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 295387.82051282,
+      "params": [
+        "red or white",
+        "true",
+        ""
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 295387.82051282,
+      "params": [
+        "fadein",
+        "redui",
+        "5"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 295692.307692307,
+      "params": [
+        "Add Camera Zoom",
+        "0.03",
+        "0.02"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 296000,
+      "params": [
+        "Add Camera Zoom",
+        "0.03",
+        "0.02"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 296003.205128205,
+      "params": [
+        "red or white",
+        "false",
+        ""
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 296153.846153846,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 296307.692307692,
+      "params": [
+        "Add Camera Zoom",
+        "0.03",
+        "0.02"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 296615.384615384,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 296615.384615384,
+      "params": [
+        "red or white",
+        "true",
+        ""
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 296923.076923077,
+      "params": [
+        "Add Camera Zoom",
+        "0.03",
+        "0.02"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 297076.923076923,
+      "params": [
+        "red or white",
+        "false",
+        ""
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 297230.769230769,
+      "params": [
+        "Add Camera Zoom",
+        "0.03",
+        "0.02"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 297384.615384615,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 297538.461538461,
+      "params": [
+        "Add Camera Zoom",
+        "0.03",
+        "0.02"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 297541.666666666,
+      "params": [
+        "red or white",
+        "true",
+        ""
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 297846.153846153,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 297846.153846153,
+      "params": [
+        "red or white",
+        "false",
+        ""
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 298153.846153846,
+      "params": [
+        "Add Camera Zoom",
+        "0.03",
+        "0.02"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 298461.538461538,
+      "params": [
+        "Add Camera Zoom",
+        "0.03",
+        "0.02"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 298464.743589743,
+      "params": [
+        "red or white",
+        "true",
+        ""
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 298615.384615384,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 298769.23076923,
+      "params": [
+        "Add Camera Zoom",
+        "0.03",
+        "0.02"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 299076.923076922,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 299076.923076923,
+      "params": [
+        "red or white",
+        "false",
+        ""
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 299384.615384615,
+      "params": [
+        "Add Camera Zoom",
+        "0.03",
+        "0.02"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 299538.461538461,
+      "params": [
+        "red or white",
+        "true",
+        ""
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 299692.307692307,
+      "params": [
+        "Add Camera Zoom",
+        "0.03",
+        "0.02"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 299846.153846153,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 300000,
+      "params": [
+        "Add Camera Zoom",
+        "0.03",
+        "0.02"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 300004.807692307,
+      "params": [
+        "red or white",
+        "false",
+        ""
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 300307.692307692,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 300310.897435897,
+      "params": [
+        "red or white",
+        "true",
+        ""
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 300615.384615384,
+      "params": [
+        "Add Camera Zoom",
+        "0.03",
+        "0.02"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 300923.076923077,
+      "params": [
+        "Add Camera Zoom",
+        "0.03",
+        "0.02"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 300927.884615384,
+      "params": [
+        "red or white",
+        "false",
+        ""
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 301076.923076923,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 301230.769230769,
+      "params": [
+        "Add Camera Zoom",
+        "0.03",
+        "0.02"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 301538.461538461,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 301538.461538461,
+      "params": [
+        "red or white",
+        "true",
+        ""
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 301846.153846154,
+      "params": [
+        "Add Camera Zoom",
+        "0.03",
+        "0.02"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 302000,
+      "params": [
+        "red or white",
+        "false",
+        ""
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 302153.846153846,
+      "params": [
+        "Add Camera Zoom",
+        "0.03",
+        "0.02"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 302307.692307692,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 302461.538461538,
+      "params": [
+        "Add Camera Zoom",
+        "0.03",
+        "0.02"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 302464.743589743,
+      "params": [
+        "red or white",
+        "true",
+        ""
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 302769.23076923,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 302769.23076923,
+      "params": [
+        "red or white",
+        "false",
+        ""
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 303384.615384615,
+      "params": [
+        "red or white",
+        "true",
+        ""
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 304000,
+      "params": [
+        "red or white",
+        "false",
+        ""
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 304461.538461538,
+      "params": [
+        "zoom",
+        "2",
+        "1"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 304923.076923077,
+      "params": [
+        "fadein",
+        "black",
+        "0.2"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 305076.923076923,
+      "params": [
+        "fadein",
+        "red",
+        "0.1"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 305230.769230769,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 305230.769230769,
+      "params": [
+        "Change Character",
+        "dad",
+        "dbtgbreakdown"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 305230.769230769,
+      "params": [
+        "fadein",
+        "whiteother",
+        "0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 305230.769230769,
+      "params": [
+        "fadein",
+        "white",
+        "0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 305230.769230769,
+      "params": [
+        "Change Character",
+        "bf",
+        "marvinbreakdown"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 305230.769230769,
+      "params": [
+        "fadeout",
+        "firegif",
+        "0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 305230.769230769,
+      "params": [
+        "fadein",
+        "blood",
+        "15"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 305230.769230769,
+      "params": [
+        "fadeout",
+        "black",
+        "0.001"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 305230.769230769,
+      "params": [
+        "fadeout",
+        "red",
+        "1"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 305307.692307692,
+      "params": [
+        "fadeout",
+        "white",
+        "5"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 305307.692307692,
+      "params": [
+        "fadeout",
+        "red",
+        "10"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 305307.692307692,
+      "params": [
+        "fadeout",
+        "whiteother",
+        "1"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 305538.461538461,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 305846.153846154,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 306153.846153846,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 306461.538461538,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 306769.230769231,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 307076.923076923,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 307384.615384615,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 307692.307692307,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 308000,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 308307.692307692,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 308615.384615384,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 308923.076923077,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 309230.769230769,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 309538.461538461,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 309846.153846154,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 310153.846153846,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 310461.538461538,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 310769.230769231,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 311076.923076923,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 311384.615384615,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 311692.307692308,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 312000,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 312307.692307692,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 312615.384615384,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 312923.076923077,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 313230.769230769,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 313538.461538461,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 313846.153846154,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 314153.846153846,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 314461.538461538,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 314769.230769231,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 315076.923076923,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 315384.615384615,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 315692.307692308,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 316000,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 316307.692307692,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 316615.384615385,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 316923.076923077,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 317230.769230769,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 317538.461538461,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 317846.153846154,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 318153.846153846,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 318461.538461538,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 318769.230769231,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 319076.923076923,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 319384.615384615,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 319692.307692308,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 320000,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 320307.692307692,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 320615.384615385,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 320923.076923077,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 321230.769230769,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 321538.461538462,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 321846.153846154,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 322153.846153846,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 322461.538461538,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 322769.230769231,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 323076.923076923,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 323384.615384615,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 323692.307692308,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 324000,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 324153.846153846,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 324461.538461538,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 324769.230769231,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 324923.076923077,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 325230.769230769,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 325538.461538462,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 325846.153846154,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 326461.538461538,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 326769.230769231,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 327076.923076923,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 327692.307692308,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 328000,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 328307.692307692,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 328923.076923077,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 329230.769230769,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 329538.461538462,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 330153.846153846,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 330461.538461538,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 330769.230769231,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 331384.615384615,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 331692.307692308,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 332000,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 332615.384615385,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 332923.076923077,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 333230.769230769,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 333846.153846154,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 334153.846153846,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 334461.538461539,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 334769.230769231,
+      "params": [
+        "Edit Shadow",
+        "dad",
+        "true"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 335076.923076923,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 335384.615384615,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 335692.307692308,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 336307.692307692,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 336615.384615385,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 336923.076923077,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 337538.461538462,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 337846.153846154,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 338153.846153846,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 338769.230769231,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 339076.923076923,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 339384.615384616,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 340000,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 340307.692307692,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 340615.384615385,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 341230.769230769,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 341538.461538462,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 341846.153846154,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 342461.538461539,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 342769.230769231,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 343076.923076923,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 343692.307692308,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 344000,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 344000,
+      "params": [
+        "zoom",
+        "2",
+        "1"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 344000,
+      "params": [
+        "fadein",
+        "black",
+        "1"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 344307.692307693,
+      "params": [
+        "Add Camera Zoom",
+        "0.06",
+        "0.04"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 344307.692307693,
+      "params": [
+        "Hud Fade",
+        "0",
+        "5"
+      ]
+    },
+    {
+      "name": "Shucks Event",
+      "time": 344615.384615385,
+      "params": [
+        "Videoplayer",
+        "end",
+        "true"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "shucks",
+  "displayName": "Shucks 3D",
+  "bpm": 195,
+  "icon": "dbtg",
+  "color": "#E86922",
+  "difficulties": [
+    "normal",
+    "hard",
+    "insane"
+  ],
+  "coopAllowed": false,
+  "opponentModeAllowed": false,
+  "needsVoices": true
+}
