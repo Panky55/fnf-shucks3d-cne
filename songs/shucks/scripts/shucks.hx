@@ -39,7 +39,8 @@ var vcr = null;
 var shadow = true;
 var shadowColor = true;
 var shadowHex = 0xFFFC0303;
-var shadowCooldown = [-1.0,-1.0,-1.0,-1.0];
+var shadowCooldown = [false,false,false,false];
+var shadowTimers = [];
 var lastHits = [-1.0,-1.0];
 var strumPos = [];
 var loading = null;
@@ -274,6 +275,10 @@ function create() {
     }
 }
 function postCreate() {
+    // Psych adds section zoom pulses below 1.35. Codename's default
+    // multiplier also scales the stage's authored zoom and only camHUD.
+    useCamZoomMult=false;
+    maxCamZoom=1.35;
     // This dynamic native callback otherwise writes a different score string
     // every frame before postUpdate restores ours, regenerating text twice.
     updateRatingStuff=null;
@@ -388,7 +393,9 @@ function stepHit(step) {
         case 640:
             chromeAmount=0.0035; boyfriend.scrollFactor.set(1,1); gf.visible=true;
             discard('shucksdoorclose'); for(n in doorway) discard(n);
-            order('boyfriend',5); order('gf',5); order('dad',9); visible(room,true);
+            // Source list insertion at index 5 puts Rose behind Marvin.
+            // Equal sorted depths put her on top, including her arm shadows.
+            order('boyfriend',5); order('gf',4); order('dad',9); visible(room,true);
         case 1024: chromeAmount=0.01;
         case 1088: chromeAmount=0.0025;
         case 1152: gf.visible=false; visible(room,false); visible(versus,true);
@@ -408,7 +415,11 @@ function stepHit(step) {
             tween('fire2',object('fire2'),{alpha:0.4},10,'cubeout');
             tween('fire3',object('fire3'),{alpha:0.5},10,'cubeout');
         case 3712: chromeAmount=0.015; for(n in room) discard(n); order('dad',27);
-        case 3968: chromeAmount=0.005; gf.visible=false; object('breakdown').visible=true;
+        case 3968:
+            chromeAmount=0.005;
+            tween('fire2',object('fire2'),{alpha:0.4},10,'cubeout');
+            tween('fire3',object('fire3'),{alpha:0.5},10,'cubeout');
+            gf.visible=false; object('breakdown').visible=true;
         case 4352: chromeAmount=0.01;
     }
 }
@@ -575,8 +586,17 @@ function onNoteHit(e) {
     if(e.noteType == 'GF Sing') return;
     if(!e.note.isSustainNote && lastHits[0] == e.note.strumTime) ghost(dad,e.direction,false,0.5);
     if(!e.note.isSustainNote) lastHits[0]=e.note.strumTime;
-    if(shadow && (!e.note.isSustainNote || (shadowCooldown[e.direction] >= 0 && Conductor.songPosition >= shadowCooldown[e.direction]))) {
-        ghost(dad,e.direction,true,0.35); shadowCooldown[e.direction]=Conductor.songPosition+700;
+    // Keep every source timer; song time also holds them while paused.
+    for(timer in shadowTimers.copy()) if(Conductor.songPosition >= timer.time) {
+        shadowCooldown[timer.direction]=true; shadowTimers.remove(timer);
+    }
+    if(shadow && (!e.note.isSustainNote || shadowCooldown[e.direction])) {
+        ghost(dad,e.direction,true,0.35);
+        // Each source trail starts its own timer. A later head must not
+        // postpone an earlier timer and suppress the next sustain trail.
+        var direction=e.direction;
+        shadowCooldown[direction]=false;
+        shadowTimers.push({direction:direction,time:Conductor.songPosition+700});
     }
     if(curStep >= 3968 && !e.note.isSustainNote) {
         var s=new FlxSprite(FlxG.random.int(0,30)*50,200);
