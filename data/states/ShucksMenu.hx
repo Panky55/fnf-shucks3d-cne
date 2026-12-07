@@ -1,5 +1,6 @@
 import funkin.backend.scripting.ModState;
 import funkin.game.PlayState;
+import funkin.menus.ModSwitchMenu;
 import funkin.options.OptionsMenu;
 import flixel.ui.FlxButton;
 import flixel.tweens.FlxTween;
@@ -79,7 +80,7 @@ function update(elapsed) {
         else if(selection == 1) FlxG.switchState(new ModState('ShucksCredits'));
         else FlxG.switchState(new OptionsMenu());
     }
-    if(FlxG.keys.justPressed.SEVEN) {openSubState(new funkin.menus.ModSwitchMenu()); return;}
+    if(FlxG.keys.justPressed.SEVEN) {openSubState(new ModSwitchMenu()); return;}
     for(i in 0...buttons.length) buttons[i].alpha=i == selection ? 1 : 0.85;
 }
 function destroy() {FlxG.mouse.visible=false;}
